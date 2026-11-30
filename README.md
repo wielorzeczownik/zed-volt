@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" width="96" alt="Volt for Zed logo"/></p>
+
 <h1 align="center">Volt for Zed</h1>
 
 <p align="center">
@@ -38,4 +40,5 @@ Then run `zed: install dev extension` in Zed and select the cloned directory.
 
 - Grammar: [tree-sitter-twig](https://github.com/gbprod/tree-sitter-twig) by gbprod
 - Extension layout based on [zed-twig](https://github.com/YussufSassi/zed-twig) by Yussuf Sassi
+- Logo icons: [Lucide](https://lucide.dev) (ISC) and [Bootstrap Icons](https://icons.getbootstrap.com) (MIT)
 - Snippets initially based on [vscode-language-volt](https://github.com/fbclol/vscode-language-volt) (MIT, (c) 2020 fbclol)
