@@ -1,0 +1,6 @@
+- name: grammar
+  color: '#5319e7'
+  description: Grammar pin or tree-sitter queries
+- name: snippets
+  color: '#c5def5'
+  description: Snippet changes
