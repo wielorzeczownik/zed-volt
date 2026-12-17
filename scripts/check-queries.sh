@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # renovate: datasource=npm depName=tree-sitter-cli
-TREE_SITTER_VERSION=0.27.2
+TREE_SITTER_VERSION=0.27.3
 
 cd "$(dirname "$0")/.."
 
