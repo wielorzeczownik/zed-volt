@@ -20,7 +20,7 @@ CI runs these on every pull request. You don't have to run them all locally, sin
 scripts/check-queries.sh
 shfmt --diff scripts/
 shellcheck scripts/*.sh
-actionlint
+jactionlint
 markdownlint-cli2 "**/*.md" "!CHANGELOG.md"
 npx prettier --check .
 ```
